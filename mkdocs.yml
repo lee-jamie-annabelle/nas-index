@@ -23,6 +23,8 @@ theme:
     - navigation.instant.progress
     - navigation.prune
     - navigation.path
+    - search.suggest
+
 
 markdown_extensions:
   - admonition

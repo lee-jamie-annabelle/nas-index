@@ -2,7 +2,6 @@
 search:
   exclude: true
 ---
-# Occupation types
 Click column headers to sort
 
 | Type      | # of persons                     |

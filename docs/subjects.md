@@ -2,8 +2,6 @@
 search:
   exclude: true
 ---
-# Subjects
-
 Jump to subject type:
 
 - [Topical](subjects.md#topical)
