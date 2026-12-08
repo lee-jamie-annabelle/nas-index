@@ -2069,6 +2069,7 @@ Click column headers to sort
     
 ## GEOGRAPHIC 
 Click column headers to sort
+
 [Back to top](subjects.md)
 
 | Subject      | # of interviews                     |
@@ -2106,6 +2107,7 @@ Click column headers to sort
     
 ## EVENT 
 Click column headers to sort
+
 [Back to top](subjects.md)
 
 | Subject      | # of interviews                     |
@@ -2132,6 +2134,7 @@ Click column headers to sort
     
 ## PERSONAL 
 Click column headers to sort
+
 [Back to top](subjects.md)
 
 | Subject      | # of interviews                     |
