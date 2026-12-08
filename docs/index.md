@@ -6,9 +6,11 @@
 
 # Welcome!
 
-You are viewing a catalogue of the National Archives of Singapore's collections. This website is automatically generated from our pilot knowledge graph, which uses the Records-in-Contexts standard to document archival records and the context in which they were created.
+You are viewing a pilot catalogue of the National Archives of Singapore's collections. This website is automatically generated from a knowledge graph, which uses the Records-in-Contexts standard to document archival records and the context in which they were created.
 
-This website is a more traditional interface for exploring the knowledge graph, and is intended to provide a Wikipedia-like "rabbit hole" experience.
+This website is a more traditional interface for exploring the knowledge graph; it is intended to provide a Wikipedia-like "rabbit hole" experience, and is not a replacement for advanced search.
+
+All data on this website is publicly available on Archives Online.
 
 ## Implemented features
 
@@ -19,15 +21,19 @@ This website is a more traditional interface for exploring the knowledge graph, 
 
     ---
 
-    Browse the oral history collection by [project](projects.md) or [subject](subjects.md).
+    Browse the oral history collection by [project](projects.md) or [subject](subjects.md)
 
 -   __Person__
 
     ---
-    Browse individuals related to the archives (e.g. creators, depositors, subjects) by [occupation type](occupation_types.md).
-    
-    Do you have someone in mind? Try searching their name in the search bar above!
+    Browse individuals related to the archives (e.g. creators, depositors, subjects) by [occupation type](occupation_types.md)
 
+-   __Search__
+
+    ---
+    Do you have a person or topic in mind? Use the search function: :material-magnify:
+
+    If you're not sure where to start--try "pattern", "graphic", or "beatles"
 </div>
 
 
