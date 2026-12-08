@@ -15,6 +15,11 @@ This website offers a more traditional interface for exploring the archives.
 
     Browse the oral history collection by [project](projects.md).
 
+-   __Person__
+
+    ---
+    
+    Do you have a person in mind? Try searching their name in the search bar above!
 
 </div>
 
@@ -23,11 +28,7 @@ This website offers a more traditional interface for exploring the archives.
 
 <div class="grid cards" markdown>
 
--   __Persons__
 
-    ---
-
-    Individuals can be related to archives in many ways--as creators, depositors, and subjects of the records, for example.
 
 
 
@@ -38,6 +39,14 @@ This website offers a more traditional interface for exploring the archives.
     Browse the oral history collection by subject.
 
     Browse the speeches collection by speaker and event type.
+
+-   __Person__
+
+    ---
+
+    Individuals can be related to archives in many ways--as creators, depositors, and subjects of the records, for example.
+
+    Browse persons by occupation.
 
 
 </div>
