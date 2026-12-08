@@ -8,7 +8,7 @@
 
 You are viewing a catalogue of the National Archives of Singapore's collections. This website is automatically generated from our pilot knowledge graph, which uses the Records-in-Contexts standard to document archival records and the context in which they were created.
 
-This website offers a more traditional interface for exploring the knowledge graph and is designed to offer a Wikipedia-like "rabbit hole" experience.
+This website is a more traditional interface for exploring the knowledge graph, and is intended to provide a Wikipedia-like "rabbit hole" experience.
 
 ## Implemented features
 
