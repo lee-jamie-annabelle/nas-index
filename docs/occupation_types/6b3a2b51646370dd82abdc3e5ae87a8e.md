@@ -2,7 +2,7 @@
 
 __Type:__ [Occupation type](../occupation_types.md)
 
-## Persons with this occupation:
+## Persons with this occupation: { data-search-exclude }
 Click column headers to sort
 
 | Person      | Born                          |Description|
