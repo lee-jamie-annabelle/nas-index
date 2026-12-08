@@ -1,0 +1,37 @@
+site_name: National Archives of Singapore
+site_url: https://mydomain.org/test
+nav:
+  - Home: index.md
+  - Records:
+    - Oral history:
+      - Projects: projects.md
+    - Speeches: speeches.md
+  - Context:
+    - Persons: persons.md
+    - Occupations: occupations.md
+    - Subjects: subjects.md
+
+theme:
+  name: material
+  palette:
+    scheme: default
+    primary: blue-grey
+    accent: light-blue
+  font: 
+    text: Rubik
+  features:
+    - navigation.sections
+    - navigation.instant
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - toc:
+      toc_depth: 0
+  - attr_list
+  - md_in_html
+
+extra_javascript:
+  - https://unpkg.com/tablesort@5.3.0/dist/tablesort.min.js
+  - javascripts/tablesort.js
