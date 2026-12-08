@@ -2,9 +2,9 @@ site_name: National Archives of Singapore
 site_url: https://mydomain.org/
 nav:
   - Home: index.md
-  - Records:
-    - Oral history:
-      - Projects: projects.md
+  - Oral history:
+    - Projects: projects.md
+    - Subjects: subjects.md
 
 theme:
   name: material
@@ -20,6 +20,7 @@ theme:
     - navigation.instant.prefetch
     - navigation.instant.progress
     - navigation.prune
+    - navigation.path
 
 markdown_extensions:
   - admonition

@@ -2,7 +2,7 @@
 
 You are viewing a catalogue of the National Archives of Singapore's collections. This website is automatically generated from our pilot knowledge graph, which uses the Records-in-Contexts standard to document archival records and the context in which they were created.
 
-This website offers a more traditional interface for exploring the archives.
+This website offers a more traditional interface for exploring the knowledge graph.
 
 ## Implemented features:
 
@@ -13,7 +13,7 @@ This website offers a more traditional interface for exploring the archives.
 
     ---
 
-    Browse the oral history collection by [project](projects.md).
+    Browse the oral history collection by [project](projects.md) or [subject](subjects.md).
 
 -   __Person__
 
@@ -36,17 +36,17 @@ This website offers a more traditional interface for exploring the archives.
 
     ---
 
-    Browse the oral history collection by subject.
-
     Browse the speeches collection by speaker and event type.
 
 -   __Person__
 
     ---
 
-    Individuals can be related to archives in many ways--as creators, depositors, and subjects of the records, for example.
+    Browse individuals related to the archives (e.g. creators, depositors, subjects) by occupation.
 
-    Browse persons by occupation.
+-   __Graph explorer__
 
+    ---
 
+    An interactive visual tool to navigate the NAS knowledge graph.
 </div>
