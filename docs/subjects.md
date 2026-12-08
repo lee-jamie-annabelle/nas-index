@@ -12,6 +12,7 @@ Jump to subject type:
 - [Personal](subjects.md#personal)
 
 ## TOPICAL
+Click column headers to sort
 
 | Subject      | # of interviews                     |
 | ----------- | -----------------------------------|
@@ -2067,6 +2068,7 @@ Jump to subject type:
     |[Zoroastrians](subjects/1184844.md)|002|
     
 ## GEOGRAPHIC 
+Click column headers to sort
 [Back to top](subjects.md)
 
 | Subject      | # of interviews                     |
@@ -2103,6 +2105,7 @@ Jump to subject type:
     |[Taiwan](subjects/1207854.md)|001|
     
 ## EVENT 
+Click column headers to sort
 [Back to top](subjects.md)
 
 | Subject      | # of interviews                     |
@@ -2128,6 +2131,7 @@ Jump to subject type:
     |[Youth Olympic Games](subjects/1796567.md)|001|
     
 ## PERSONAL 
+Click column headers to sort
 [Back to top](subjects.md)
 
 | Subject      | # of interviews                     |
