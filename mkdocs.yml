@@ -5,6 +5,8 @@ nav:
   - Oral history:
     - Projects: projects.md
     - Subjects: subjects.md
+  - Person:
+    - Occupation types: occupation_types.md
 
 theme:
   name: material
