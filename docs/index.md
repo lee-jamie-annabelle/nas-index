@@ -1,7 +1,7 @@
 
 <figure markdown="span">
   ![Image title](img0103-dithered.png){ width="400" }
-  <figcaption>Archives & Oral History Department - Audio typist transcribes transcripts (1982)</figcaption>
+  <figcaption>Archives & Oral History Department - Audio typist transcribes records (1982)</figcaption>
 </figure>
 
 # Welcome!
