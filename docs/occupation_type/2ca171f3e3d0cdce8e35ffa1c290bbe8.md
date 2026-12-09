@@ -5,7 +5,7 @@ tags:
 
 # Musician
 
-__Type__: Occupation type
+__Type__: [Occupation type](../occupation_type_index.md)
 
 ## Persons { data-search-exclude }
 
