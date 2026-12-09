@@ -1,3 +1,8 @@
+---
+tags:
+    - "occupation type"
+---
+
 # Bookkeeper
 
 __Type__: Occupation type

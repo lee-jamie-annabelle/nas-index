@@ -1,3 +1,8 @@
+---
+tags:
+    - "occupation type"
+---
+
 # Cyclist
 
 __Type__: Occupation type

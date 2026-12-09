@@ -1,3 +1,8 @@
+---
+tags:
+    - "occupation type"
+---
+
 # Artistic director
 
 __Type__: Occupation type

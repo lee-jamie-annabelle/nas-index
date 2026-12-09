@@ -1,3 +1,8 @@
+---
+tags:
+    - "occupation type"
+---
+
 # Short story writer
 
 __Type__: Occupation type

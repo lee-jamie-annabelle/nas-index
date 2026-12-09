@@ -1,3 +1,8 @@
+---
+tags:
+    - "occupation type"
+---
+
 # Interpreter
 
 __Type__: Occupation type

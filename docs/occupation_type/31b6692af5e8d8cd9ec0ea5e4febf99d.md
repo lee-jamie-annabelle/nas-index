@@ -1,3 +1,8 @@
+---
+tags:
+    - "occupation type"
+---
+
 # Diplomat
 
 __Type__: Occupation type

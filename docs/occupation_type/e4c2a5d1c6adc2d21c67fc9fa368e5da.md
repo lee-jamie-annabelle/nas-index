@@ -1,3 +1,8 @@
+---
+tags:
+    - "occupation type"
+---
+
 # Blogger
 
 __Type__: Occupation type

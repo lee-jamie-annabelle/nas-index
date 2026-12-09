@@ -1,3 +1,8 @@
+---
+tags:
+    - speech
+---
+    
 # EXCERPTS OF A NATIONAL DAY RALLY SPEECH MADE BY THE PRIME MINISTER, MR. LEE KUAN YEW, AT THE NATIONAL DAY RALLY AT THE NATIONAL THEATRE ON 13 AUGUST 1977
 __[Click here to view this item on Archives Online](https://www.nas.gov.sg/archivesonline/speeches/record-details/921f5f38-1724-11ee-9776-0050569c7836)__
     

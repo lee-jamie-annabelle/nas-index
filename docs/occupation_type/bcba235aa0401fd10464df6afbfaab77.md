@@ -1,3 +1,8 @@
+---
+tags:
+    - "occupation type"
+---
+
 # Composer
 
 __Type__: Occupation type

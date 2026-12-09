@@ -1,3 +1,8 @@
+---
+tags:
+    - "occupation type"
+---
+
 # Architect
 
 __Type__: Occupation type

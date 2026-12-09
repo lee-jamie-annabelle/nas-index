@@ -1,3 +1,8 @@
+---
+tags:
+    - "occupation type"
+---
+
 # Sculptor
 
 __Type__: Occupation type
