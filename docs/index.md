@@ -21,12 +21,12 @@ All data on this website is publicly available on Archives Online.
 
     ---
 
-    Browse the oral history collection by [project](projects.md) or [subject](subjects.md)
+    Browse the oral history collection by [project](project_index.md) or [subject](subject_index.md)
 
 -   __Person__
 
     ---
-    Browse individuals related to the archives (e.g. creators, depositors, subjects) by [occupation type](occupation_types.md)
+    Browse individuals related to the archives (e.g. creators, depositors, subjects) by [occupation type](occupation_type_index.md)
 
 -   __Search__
 

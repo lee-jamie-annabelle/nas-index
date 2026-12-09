@@ -3,10 +3,10 @@ site_url: https://mydomain.org/
 nav:
   - Home: index.md
   - Oral history:
-    - Projects: projects.md
-    - Subjects: subjects.md
+    - Projects: project_index.md
+    - Subjects: subject_index.md
   - Person:
-    - Occupation types: occupation_types.md
+    - Occupation types: occupation_type_index.md
 
 theme:
   name: material
