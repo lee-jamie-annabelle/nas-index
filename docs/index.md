@@ -23,17 +23,19 @@ All data on this website is publicly available on Archives Online.
 
     Browse the oral history collection by [project](project_index.md) or [subject](subject_index.md)
 
+    Browse the speeches collection by [speaker](speaker_index.md)
+
 -   __Person__
 
     ---
-    Browse individuals related to the archives (e.g. creators, depositors, subjects) by [occupation type](occupation_type_index.md)
+    Browse individuals related to the archives (e.g. creators, depositors, subjects) alphabetically, or by [occupation type](occupation_type_index.md)
 
 -   __Search__
 
     ---
     Do you have a person or topic in mind? Use the search function: :material-magnify:
 
-    If you're not sure where to start--try "pattern", "graphic", or "beatles"
+    Tip: You can use "*" as a wildcard--it matches any character!
 </div>
 
 
@@ -46,7 +48,7 @@ All data on this website is publicly available on Archives Online.
 
     ---
 
-    Browse the speeches collection by speaker and event type.
+    Browse the speeches collection by event type.
 
 
 -   __Graph explorer__
