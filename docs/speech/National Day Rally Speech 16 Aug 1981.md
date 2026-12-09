@@ -2,7 +2,7 @@
 tags:
     - speech
 ---
-    
+
 # TRANSCRIPT OF A SPEECH MADE BY PRIME MINISTER LEE KUAN YEW AT THE NATIONAL DAY CULTURAL SHOW AND RALLY HELD AT THE NATIONAL THEATRE ON 16 AUG 81
 __[Click here to view this item on Archives Online](https://www.nas.gov.sg/archivesonline/speeches/record-details/6373ff1c-1725-11ee-9776-0050569c7836)__
     
