@@ -14,7 +14,7 @@ nav:
     - M-S: person_m_s_index.md
     - T-Z: person_t_z_index.md
 theme:
-  name: material
+  variant: modern
   palette:
     scheme: default
     primary: blue-grey
