@@ -5,9 +5,14 @@ nav:
   - Oral history:
     - Projects: project_index.md
     - Subjects: subject_index.md
-  - Person:
+  - Speeches:
+    - Speakers: speaker_index.md
+  - Persons:
     - Occupation types: occupation_type_index.md
-
+    - A-F: person_a_f_index.md
+    - G-L: person_g_l_index.md    
+    - M-S: person_m_s_index.md
+    - T-Z: person_t_z_index.md
 theme:
   name: material
   palette:
@@ -24,6 +29,7 @@ theme:
     - navigation.prune
     - navigation.path
     - search.suggest
+    - navigation.expand
 
 
 markdown_extensions:
