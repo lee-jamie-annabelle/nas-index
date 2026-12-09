@@ -16,9 +16,19 @@ nav:
 theme:
   variant: modern
   palette:
-    scheme: default
-    primary: blue-grey
-    accent: light-blue
+    # Palette toggle for light mode
+    - scheme: default
+      toggle:
+        icon: lucide/sun
+        name: Switch to dark mode
+
+    # Palette toggle for dark mode
+    - scheme: slate
+      toggle:
+        icon: lucide/moon
+        name: Switch to light mode
+    - primary: blue-grey
+    - accent: teal
   font: 
     text: Rubik
   features:
