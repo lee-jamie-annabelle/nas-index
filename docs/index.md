@@ -23,7 +23,7 @@ All data on this website is publicly available on Archives Online.
 
     Browse the oral history collection by [project](project_index.md) or [subject](subject_index.md)
 
-    Browse the speeches collection by [speaker](speaker_index.md)
+    Browse the speeches collection by [speaker](speaker_index.md) or [event type](event_type_index.md)
 
 -   __Person__
 

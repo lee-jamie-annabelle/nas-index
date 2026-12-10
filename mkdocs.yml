@@ -7,6 +7,7 @@ nav:
     - Subjects: subject_index.md
   - Speeches:
     - Speakers: speaker_index.md
+    - Event type: event_type_index.md
   - Persons:
     - Occupation types: occupation_type_index.md
     - A-F: person_a_f_index.md
