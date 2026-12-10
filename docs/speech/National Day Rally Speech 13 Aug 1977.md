@@ -18,6 +18,6 @@ __Document number:__ National Day Rally Speech 13 Aug 1977
 
 __Speaker:__ [Lee, Kuan Yew](../person/18338366.md)
 
-__Event type:__ https://nas.gov.sg/vocabularies/eventTypes#NationalDayRally
+__Event type:__ [National Day Rally](../event_type/e956718a0f35c06408f99cf1452be489.md)
 
 __Date:__ 1977-08-13
