@@ -10,10 +10,7 @@ nav:
     - Event types: event_type_index.md
   - Persons:
     - Occupation types: occupation_type_index.md
-    - A-F: person_a_f_index.md
-    - G-L: person_g_l_index.md    
-    - M-S: person_m_s_index.md
-    - T-Z: person_t_z_index.md
+    - A-Z: person_alphabetical_index.md
 theme:
   variant: modern
   palette:
@@ -54,6 +51,9 @@ markdown_extensions:
   - pymdownx.emoji:
       emoji_index: !!python/name:material.extensions.emoji.twemoji
       emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
 
 extra_javascript:
   - https://unpkg.com/tablesort@5.3.0/dist/tablesort.min.js
