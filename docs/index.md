@@ -48,7 +48,7 @@ All data on this website is publicly available on Archives Online.
 
     ---
 
-    Browse the speeches collection by event type.
+    Browse the photos collection...
 
 
 -   __Graph explorer__
